@@ -1,13 +1,14 @@
 """Runs a method on the cases and saves each answer at once, so a stopped run can go on later.
 
 python scripts/run_eval.py checklist
-python scripts/run_eval.py agent --limit 20 --gap 4
+python scripts/run_eval.py agent --limit 20 --minutes 10
 """
 
 import argparse
 import json
 import random
 import sys
+import time
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import asdict
@@ -26,7 +27,8 @@ p.add_argument("method", choices=["checklist", "one_answer", "agent"])
 p.add_argument("--limit", type=int, default=0, help="run only this many new cases, chosen at random")
 p.add_argument("--only", choices=["all", "kept_aside", "open", "special"], default="all")
 p.add_argument("--workers", type=int, default=1)
-p.add_argument("--gap", type=float, default=0.0, help="seconds to wait before each call")
+p.add_argument("--per-minute", type=int, default=14, help="calls a minute; the free limit is 15")
+p.add_argument("--minutes", type=float, default=0, help="stop starting new cases after this long")
 a = p.parse_args()
 
 path = ROOT / f"data/runs/{a.method}.jsonl"
@@ -43,12 +45,13 @@ pick = {
 todo = [c for c in all_cases() if c.id not in saved and pick[a.only](c)]
 random.Random(7).shuffle(todo)
 todo = todo[: a.limit or None]
-model = None if a.method == "checklist" else Gemini(gap=a.gap)
+model = None if a.method == "checklist" else Gemini(per_minute=a.per_minute)
 stopped = []
+start = time.time()
 
 
 def run(case):
-    if stopped:
+    if stopped or (a.minutes and time.time() - start > a.minutes * 60):
         return
     try:
         d, trace = checklist(case) if a.method == "checklist" else (investigate if a.method == "agent" else one_answer)(case, model)

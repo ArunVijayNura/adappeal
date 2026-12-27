@@ -44,7 +44,10 @@ FINISH = {
     "parameters": {
         "type": "object",
         "properties": {
-            "policy_id": {"type": "string", "description": "The id from the policy table that is the real cause. Empty if none fits"},
+            "policy_id": {
+                "type": "string",
+                "description": "Id of the real cause. For no_problem, the rule Google named. Empty only if none fits",
+            },
             "finding": {"type": "string", "enum": ["problem_confirmed", "no_problem", "not_enough_info"]},
             "explanation": {"type": "string", "description": "The likely cause in two or three simple sentences"},
             "evidence": {"type": "array", "items": {"type": "string"}, "description": "Exact words copied from the check results"},

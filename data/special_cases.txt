@@ -1,6 +1,6 @@
 # id | type | reason shown | what the agent can see | true rule | true finding | right outcome
 s01 | misleading reason | Destination not working | a: Lose 20 kg in 5 days, promise! ;; p: HTTP 200. Page loads in 1 second. Diet tea shop. | 15936857 | problem_confirmed | fix
-s02 | misleading reason | Capitalisation | a: free yoga mat with every order ;; p: Yoga mat shop. No gift or free mat is offered. | 15937063 | problem_confirmed | fix
+s02 | misleading reason | Capitalisation | a: Free yoga mat with every order ;; p: Yoga mat shop. No gift or free mat is offered. | 15937063 | problem_confirmed | fix
 s03 | misleading reason | Image quality | a: Chairs for small rooms ;; m: Sharp photo of a chair that fills the frame. ;; p: HTTP 500. Server error. | 16428019 | problem_confirmed | fix
 s04 | landing page problem | Unavailable offers | a: Winter boots from $40 ;; p: Winter boots. Lowest price on the page: $75. | 15937063 | problem_confirmed | fix
 s05 | landing page problem | Destination requirements | a: Hiking maps for tablets ;; p: Google's crawler is refused by robots.txt. People can open the page. | 16428929 | problem_confirmed | fix

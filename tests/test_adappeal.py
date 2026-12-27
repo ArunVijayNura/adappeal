@@ -164,3 +164,21 @@ def test_no_key_in_the_project():
     for p in ROOT.rglob("*"):
         if p.is_file() and p.suffix in {".py", ".md", ".txt", ".toml", ".csv", ".jsonl", ".yml"} and ".venv" not in p.parts:
             assert "AIza" + "Sy" not in p.read_text(encoding="utf-8", errors="ignore"), p
+
+
+def test_agent_is_told_to_rewrite_a_bad_correction():
+    bad = finish("15936857", "problem_confirmed", ["guaranteed"], corrected_ad_text="FREE WORKOUTS NOW", fix_list=["Remove the promise"])
+    good = finish("15936857", "problem_confirmed", ["guaranteed"], corrected_ad_text="20 minute home workouts", fix_list=["Remove the promise"])
+    d, _ = investigate(case("15936857-right"), Script(READ, bad, good))
+    assert (d.outcome, d.corrected_ad_text) == ("fix", "20 minute home workouts")
+
+
+def test_missing_details_also_block_a_fix():
+    d, _ = investigate(case("s14"), Script(READ, finish("15938375", "problem_confirmed", ["Try the music app free"], fix_list=["Show the price"])))
+    assert (d.outcome, d.finding) == ("person", "not_enough_info")
+
+
+def test_appeal_needs_a_look_at_the_page_even_for_an_image_reason():
+    s = Script([("read_ad", {}), ("recent_changes", {})], finish("14848199", "no_problem", ["Sharp photo of a chair"]))
+    d, _ = investigate(case("s03"), s)
+    assert d.outcome == "person"

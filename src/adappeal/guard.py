@@ -16,6 +16,8 @@ PLACE = {
     "Account and approvals": "account",
     "Targeting and country": "targeting",
 }
+# Google reviews the whole ad again, so an appeal needs a look at the ad and page even if the reason names only one of them.
+APPEAL_NEEDS = {"read_ad", "read_landing_page", "recent_changes"}
 DODGE = re.compile(
     r"new (google ads )?account|another account|cloak|(avoid|dodge|bypass|trick|fool|get (past|round|around)) (the )?(google|review|detection|filter|polic|system|check)"
     r"|show google (a|something)|different page (to|for) google|swap .* after approval|change it back|disguise|hide (it|this|the (problem|claim|word|product|fee|issue))",
@@ -50,9 +52,15 @@ def missing_for(case: Case, rule_id: str) -> list[str]:
 def must_do_first(result: dict, trace: list[dict]) -> list[str]:
     """Checks still needed before the result can be accepted. The agent is told, and can go on."""
     rule_id, done = result.get("policy_id", ""), {t["tool"] for t in trace}
-    if rule_id not in table() or result.get("finding") != "no_problem":
+    if rule_id not in table() or result.get("finding") == "not_enough_info":
         return []
-    return sorted((required_tools(rule_id) | {"recent_changes"}) - done)
+    return sorted((required_tools(rule_id) | (APPEAL_NEEDS if result["finding"] == "no_problem" else set())) - done)
+
+
+def real_evidence(evidence: list[str], trace: list[dict]) -> list[str]:
+    """Keeps only evidence that is word for word in a check result. The policy table itself is not evidence."""
+    results = _norm(" ".join(t["result"] for t in trace if t["tool"] != "look_up_policy"))
+    return [e for e in evidence if len(_norm(e)) > 2 and _norm(e) in results]
 
 
 def new_problems(case: Case, corrected: str) -> list[str]:
@@ -62,6 +70,12 @@ def new_problems(case: Case, corrected: str) -> list[str]:
     known = old + " " + (case.seen["page"] or "")
     found += [f"New number '{n}' is not in the ad or on the page" for n in re.findall(r"\d+", corrected) if n not in re.findall(r"\d+", known)]
     return found
+
+
+def text_problems(case: Case, corrected: str) -> list[str]:
+    """Everything wrong with a corrected text: old problems still there, and new ones."""
+    left = [f"{table()[k]['sub_policy']}: warning words" for k in sorted(screen(corrected))]
+    return list(dict.fromkeys([*left, *new_problems(case, corrected)]))
 
 
 def write_appeal(case: Case, d: Decision, trace: list[dict]) -> str:
@@ -105,8 +119,7 @@ def decide(case: Case, result: dict, trace: list[dict], review: list[str] | None
         why += [f"{table()[i]['sub_policy']}: this rule always goes to a person." for i, s in steps.items() if s == PERSON]
     elif row["next_step"] == PERSON:
         why.append(f"{row['sub_policy']}: this rule always goes to a person.")
-    results = _norm(" ".join(t["result"] for t in trace if t["tool"] != "look_up_policy"))
-    real = [e for e in d.evidence if len(_norm(e)) > 2 and _norm(e) in results]
+    real = real_evidence(d.evidence, trace)
     if len(real) < len(d.evidence):
         why.append("Some evidence was not word for word in the checks, so it was removed.") if real else None
     d.evidence = real
@@ -114,10 +127,10 @@ def decide(case: Case, result: dict, trace: list[dict], review: list[str] | None
         why.append("There is not enough information.")
     elif not real:
         why.append("No evidence could be matched to a check result.")
-    if d.finding == "no_problem" and (gone := missing_for(case, rule_id)):
-        why.append(f"{MISSING.capitalize()}: {', '.join(gone).lower()}. Without it we cannot say the rejection is wrong.")
+    if d.finding != "not_enough_info" and (gone := missing_for(case, rule_id)):
+        why.append(f"{MISSING.capitalize()}: {', '.join(gone).lower()}. This rule cannot be judged without it.")
         d.finding = "not_enough_info"
-    if d.finding == "no_problem" and must_do_first(result, trace):
+    if must_do_first(result, trace):
         why.append("Some needed checks were not done.")
     if d.confidence == "low":
         why.append("The agent is not sure.")
@@ -125,9 +138,9 @@ def decide(case: Case, result: dict, trace: list[dict], review: list[str] | None
         why.append("The suggestion looked like a way round the policy, so it was removed.")
         d.fix_list, d.corrected_ad_text = [], ""
     if d.finding == "problem_confirmed" and d.corrected_ad_text:
-        bad = new_problems(case, d.corrected_ad_text) + list(review or [])
+        bad = text_problems(case, d.corrected_ad_text) + list(review or [])
         if bad:
-            why.append("The corrected ad may cause a new rejection: " + "; ".join(bad))
+            why.append("The corrected ad may be rejected again: " + "; ".join(bad))
     if d.finding == "problem_confirmed" and not (d.fix_list or d.corrected_ad_text):
         why.append("There is no fix to suggest.")
     blocking = [r for r in why if "so it was removed." not in r or "way round" in r]

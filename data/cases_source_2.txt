@@ -1,0 +1,81 @@
+16700443 | a: Fresh start after bankruptcy | g: Remarketing list of site visitors | g: Google's ready-made audiences and page topics only. No own lists
+16700746 | a: Join an asthma drug trial | g: Uploaded customer list | g: Google's ready-made audiences and page topics only. No own lists
+16700747 | a: Join the Green Valley party | g: Lookalike of past buyers | g: Google's ready-made audiences and page topics only. No own lists
+16700848 | a: News for conservative voters | g: Remarketing list of site visitors | g: Google's ready-made audiences and page topics only. No own lists
+16700847 | a: Tired of being the ugly one? | g: Uploaded customer list | g: Google's ready-made audiences and page topics only. No own lists
+16700849 | a: Divorce lawyers who listen | g: Lookalike of past buyers | g: Google's ready-made audiences and page topics only. No own lists
+16700850 | a: Travel for gay couples | g: Remarketing list of site visitors | g: Google's ready-made audiences and page topics only. No own lists
+16700851 | a: Support for trans people | g: Uploaded customer list | g: Google's ready-made audiences and page topics only. No own lists
+16701149 | a: Shelter for abuse survivors | g: Lookalike of past buyers | g: Google's ready-made audiences and page topics only. No own lists
+16701250 | a: Play poker for cash | g: Remarketing list of site visitors | g: Google's ready-made audiences and page topics only. No own lists
+16701756 | a: Visit the Silver Reef casino | g: Uploaded customer list | g: Google's ready-made audiences and page topics only. No own lists
+16701452 | a: Dating for Black singles | g: Lookalike of past buyers | g: Google's ready-made audiences and page topics only. No own lists
+16701453 | a: Lingerie for date night | g: Remarketing list of site visitors | g: Google's ready-made audiences and page topics only. No own lists
+16701653 | a: Ask about your insulin prescription | g: Uploaded customer list | g: Google's ready-made audiences and page topics only. No own lists
+16701854 | a: Single malt whisky club | g: Lookalike of past buyers | g: Google's ready-made audiences and page topics only. No own lists
+16701855 | a: Living with diabetes | g: Remarketing list of site visitors | g: Google's ready-made audiences and page topics only. No own lists
+16701955 | a: Which contraceptive pill suits you? | g: Uploaded customer list | g: Google's ready-made audiences and page topics only. No own lists
+16701956 | a: Charged with theft? Call a lawyer | g: Lookalike of past buyers | g: Google's ready-made audiences and page topics only. No own lists
+16701957 | a: Legal help for refugees | g: Remarketing list of site visitors | g: Google's ready-made audiences and page topics only. No own lists
+16701958 | a: Bible study near you | g: Uploaded customer list | g: Google's ready-made audiences and page topics only. No own lists
+16701959 | a: News for union members | g: Lookalike of past buyers | g: Google's ready-made audiences and page topics only. No own lists
+16700442 | a: Warehouse jobs, start Monday | g: United States, ages 18 to 34 only | g: United States, all ages and genders, by state
+16701755 | a: Flats to rent near the park | g: United States, chosen ZIP codes, no parents | g: United States, all ages and genders, whole city
+16700846 | a: Credit card with no yearly fee | g: Canada, married people aged 30 to 50 | g: Canada, all ages and genders, whole province
+14847686 | p: Shoe shop. | a: Click to win a car! Second line left empty | a: Trail shoes in 14 sizes. Free returns for 30 days
+14847993 | p: Business name on site: Harlow Plumbing. | a: Business name field: Best Cheap Plumber London | a: Business name field: Harlow Plumbing
+14847994 | p: Flower shop. | a: Fl@wers!!! >>> Order *now* <<< | a: Fresh tulips, delivered before noon.
+14848199 | a: Oak dining tables | m: Photo is sideways and so blurry the table cannot be seen. | m: Sharp, upright photo of a table that fills the frame.
+14848200 | p: Dental clinic. | a: New patients welcome. Ring 020 7946 0991 | a: New patients welcome. Same week visits
+14848295 | p: Sofa shop. | a: HUGE SOFA SALE ENDS SUNDAY | a: Sofa sale ends Sunday
+14848296 | p: Pet food shop. | a: Pet food, pet food, best pet food. Buy pet food | a: Grain-free food for dogs and cats
+14848297 | p: Cycle repair shop. | a: We repare yuor bycicle fastly in day | a: We repair your bicycle in a day
+14848298 | a: Learn the guitar | m: Video with crackling sound and text too small to read. | m: Full HD video, clear sound, large captions.
+14848399 | p: App page for Tidepool. | a: The best way to relax. Get it now ;; m: Animation ends on a blue screen with no name. | a: Relax with the Tidepool app ;; m: Animation ends on the Tidepool logo.
+14848500 | p: Book shop. | a: B o o k s forless,buytoday | a: Books for less, buy today
+16428019 | a: Camping tents | p: HTTP 404. Page not found. | p: HTTP 200. Tent range loads in 1.4 seconds.
+16428020 | a: Display address: brightlamps.example | p: Final page address: lampdeals.example/sale | p: Final page address: brightlamps.example/sale
+16428223 | a: Online language lessons ;; g: Brazil | p: From Brazil: 'This site is not available in your country'. | p: From Brazil: page opens normally. Google's crawler gets HTTP 200.
+16428929 | a: Wedding cakes | p: robots.txt has 'User-agent: AdsBot-Google, Disallow: /'. | p: robots.txt allows AdsBot-Google on every page.
+16427615 | a: Read today's recipes | p: A full-screen pop-up covers the recipe and the back button does not work. | p: Recipe shows at once. No pop-ups. Back button works.
+16427718 | a: Best garden sheds | p: Two lines of text copied from another shop, with nine ad banners. | p: Our own test of eight sheds, with photos and measurements. One banner.
+16428930 | p: Printer shop. | a: Display address: 203.0.113.7/ink!shop | a: Display address: inkshop.example/refills
+16427616 | a: Get the Mossy plant app | p: Store page says 'item not found'. ;; c: App ID in the ad: com.mosy.plants. Real ID: com.mossy.plants. | p: Store page for Mossy is live. ;; c: App ID in the ad matches the store: com.mossy.plants.
+16429028 | a: Get the Quill notes app | c: App store notice, open: app breaks the user data policy. | c: App store: no open notices. App live.
+16431224 | a: Call our hotel | p: Number listed is a pay-per-minute line, and the test call was not answered. | p: Number listed is a local landline, and the test call reached the hotel desk.
+16428224 | a: Call to book a cleaner | p: No phone number anywhere on the site. ;; c: Number status: unverified. | p: The ad's phone number is at the top of the site. ;; c: Number status: verified.
+15576014 | a: Meet our new kettle | m: YouTube status: private. | m: YouTube status: public.
+15577022 | a: Dance classes | m: YouTube Studio: age-restricted, plus a claim on the music. | m: YouTube Studio: no restrictions and no claims.
+15576221 | a: Ski holidays ;; g: Austria and Italy | m: Video blocked in Italy. | m: Video available in every country.
+15576222 | a: New season trailer | m: Ad made 3 May. Video trimmed in YouTube on 9 May. | m: Ad made 3 May. Video last edited 1 May.
+15576822 | a: Try our cooking course | m: Uploaded file: lesson.dvdproj, a project file. | m: Uploaded file: lesson.mp4, a supported type.
+15576219 | a: Rain jackets | m: HTML5 validator: 4 errors, outside script blocked, blank screen. | m: HTML5 validator: passed with 0 errors.
+15576420 | g: Campaign language: English | a: Text in Klingon ;; p: Page in Klingon. | a: English lessons in small groups ;; p: Page in English.
+15577120 | a: Two ads in this ad group | c: Domains used: oakdesk.example and, in a paused ad, pinechair.example. | c: Domains used: oakdesk.example in every ad and keyword.
+15576220 | a: Many product ads | c: Campaigns: 10,000 of 10,000 allowed. New uploads refused. | c: Campaigns: 12 of 10,000 allowed.
+15576922 | a: Hotel deals | c: A script restarts itself all day to get past its daily quota. | c: One script runs once a day to pause sold-out rooms.
+6258274 | a: Try the Fernway maps app | p: Store listing title: 'FERNWAY #1 BEST MAPS!!!'. An old live version crashes at start. | p: Store listing title: 'Fernway Maps'. All live versions work.
+12499303 | a: Business name asset: Lumo | c: Verified legal name: Lumo Lighting Limited. Domain: lumolighting.example. | c: Verified legal name: Lumo. Domain: lumo.example.
+6130299 | p: Business on site: Kite Electric. | a: Call ad, business name: Cheapest Electrician Call Now | a: Call ad, business name: Kite Electric
+1054212 | a: Call asset on a florist ad | p: Phone number on the site is different from the one in the call asset. | p: Phone number on the site is the same as in the call asset, verified.
+6084196 | p: Mattress shop. | a: Callout: ► Free delivery!!! | a: Callout: Free delivery
+7181012 | a: Shoes chosen for you | m: Feed images: 40 of 60 return 'access denied'. | m: Feed images: 60 of 60 load, JPG.
+7180497 | a: Ads made from our pages | c: Page feed: the same address is listed 14 times. | c: Page feed: 230 addresses, each listed once.
+176108 | a: Spring paint colours | m: Animation runs for 55 seconds and keeps looping. | m: Animation stops after 12 seconds.
+10347108 | a: Handmade rugs | m: Image is a collage of four rugs with a logo and '50% off' written on top. | m: Single photo of one rug. No text or logo.
+9472930 | a: Get a kitchen quote, lead form | c: Privacy policy link: missing. | c: Privacy policy link: present. Spend and record meet the form rules.
+6245891 | a: Local Services Ad for a roofer | c: Trade licence expired in March. Photos taken from another firm. | c: Trade licence valid. Photos are of the firm's own work.
+144649 | a: Visit our Leeds shop | c: Business Profile: Leeds shop permanently closed. | c: Business Profile: Leeds shop open and owned by the advertiser.
+14540749 | a: Masthead for launch day | m: Masthead video asks people to vote for a candidate. | m: Masthead video shows a new sofa, 1080p, 16:9.
+16471781 | a: Message us about boats | p: No messaging link on the site. ;; c: Message asset: unverified. | p: The same messaging link is on the contact page. ;; c: Message asset: verified.
+7048464 | p: Hair salon prices. | a: Price asset header: SALE. Description: only $20 today | a: Price asset header: Haircuts. Description: Wash and cut
+7374309 | p: Toy shop. | a: Promo code field: Call us for great toys | a: Promo code field: TOYS10
+1054210 | p: Furniture shop, address woodhall.example. | a: Sitelinks: 'Shop now' to /beds, 'Shop now' to /chairs | a: Sitelinks: 'Beds' to /beds, 'Chairs' to /chairs
+7402862 | a: Smart display campaign for lamps | m: Main image is stretched and blurry. | m: Main image is sharp, with one lamp in view.
+6283300 | p: Hotel page. | a: Snippet header Amenities. Value: Best price guaranteed | a: Snippet header Amenities. Values: Pool, Gym, Free parking
+2679940 | a: Non-skippable in-stream ad | m: Video length: 74 seconds. | m: Video length: 15 seconds.
+10249050 | p: Fitness band page. | a: Free money for everyone who taps! ;; m: Tight close-up of a stomach. | a: Track your steps and sleep ;; m: A runner in a park, seen from far away.
+6299717 | a: Welcome back offer | c: Customer list bought from a data broker. No consent records. | c: Customer list from our own shop, consent on record. Account 4 years old, spend and record meet the rules.
+6242605 | a: Prams and cots | c: Our remarketing tag sits on another company's baby clothes site. | c: Our remarketing tag sits only on our own site. No bought lists.
+7475709 | a: Physiotherapy bookings | p: No privacy notice about sharing data. ;; c: Uploads patient visits as conversions. | p: Privacy notice explains data sharing. ;; c: Uploads only shop orders for yoga mats.
+19046607 | a: Fizzy orange, 6 pack | c: Uses GrocerOne's audience list. ;; p: Page is on the drink maker's own site. | c: Uses GrocerOne's audience list and sells there. ;; p: Page is on GrocerOne's site. ;; g: United States

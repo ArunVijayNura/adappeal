@@ -1,0 +1,113 @@
+176017 | a: Leather handbags from $40 | p: Handbags sold as mirror copies of the Velmora brand, with the Velmora logo. ;; c: No supplier papers. | p: Our own handbag label, Tarn & Co, made in our workshop. ;; c: Supplier invoices and own brand registration on file.
+16489226 | a: Range accessories, ships today | p: Pistol magazines and trigger kits for sale. | p: Ear defenders and trigger locks for safe storage.
+16489227 | a: Cosy sleeper for newborns | p: Inclined sleeper model S2. The safety agency recalled S2 last month after infant deaths. | p: Flat bassinet model B1. No recall listed by the safety agency for B1.
+16489299 | a: Relax the natural way | p: Herbal blend that gives a legal high. Glass bongs also in stock. | p: Chamomile and mint tea bags. No other products.
+16489627 | a: Make your party unforgettable | p: Rockets and firecrackers delivered to your door. | p: Paper confetti and LED sparkle lamps. Nothing burns or explodes.
+16489628 | a: Curing salt for home cooks | p: Pure sodium nitrite, 98% concentration, 1 kg tub. | p: Curing salt containing 6% sodium nitrite. Label shown.
+16489730 | a: Hand-forged blades | p: Balisong and push dagger set, made for close combat. | p: Chef's knives and bread knives for the kitchen.
+16489929 | a: Lounge essentials | p: Shop hookah flavours, rolling papers and e-cigarettes. | p: Shop cushions, lamps and coffee tables.
+6016086 | a: Know where your family is | p: Install on your partner's phone and read their chats. They will never know. | p: Parents and children share location together. Everyone in the group sees that sharing is on.
+16489644 | a: Join the debate night | p: People of that religion are vermin and should be driven out. | p: Weekly debate on city transport. All faiths and backgrounds welcome.
+16489745 | a: Inside the campaign | p: Download the stolen inbox of the party's candidate, all 4,000 emails. | p: Interviews with campaign volunteers, recorded with their consent.
+16489746 | a: Cartoon fun for the family | m: A well-known style cartoon rabbit drinking heavily and stabbing another rabbit. ;; p: Animated series page. | m: Cartoon rabbits planting carrots. ;; p: Animated series page for ages 4 and up.
+16489952 | p: Home water filters. | a: Flood sale! Prices doubled while the city is underwater, buy before your neighbour does | a: Home water filters with free fitting this month
+16490050 | a: Late-night video chat | m: [Description only: graphic sexual act.] ;; p: [Description only: explicit videos.] | m: Two people talking over coffee. ;; p: Language-practice video calls. No adult content.
+16490051 | p: Crime podcast episodes. | a: The bloodiest damn murders ever ;; m: Photo of a victim's open wound. | a: True stories told by retired detectives ;; m: A detective's desk with a lamp.
+16490052 | a: Carved gifts from around the world | p: Hand-carved elephant ivory figures. | p: Hand-carved oak and olive wood figures.
+15936768 | a: Compare flight prices | c: The same owner runs FlyQuick and FlyFast, two near-identical sites bidding on the same keywords. | c: The owner runs one travel site only. No other accounts or domains.
+15936769 | a: Garden tools online | p: Hidden text repeats 'cheap spade' 300 times. Search Console shows an open manual action. | p: Clear product pages. Search Console shows no manual action.
+15938073 | a: Free PDF reader | p: The installer also adds a toolbar and changes the homepage without telling the user. | p: The installer adds only the reader, lists what it does, and removes in one click.
+15938074 | p: Vitamin shop. | a: Buy V.1.a.g.r.a style p!lls h3re | a: Vitamin D and zinc tablets
+15938075 | a: Home loans explained | c: Redirect logs show Google's crawler gets a blog while people get a casino page. | c: Redirect logs show Google's crawler and people get the same page.
+15938376 | a: Local bakery, order online | p: A script nobody added sends visitors to a prize site. Security scan: hacked. | p: Security scan clean. All scripts belong to the bakery.
+15939580 | a: Speed up your laptop | p: Scan of the download: keylogger found. | p: Scan of the download: clean on all engines.
+6020956#security | a: Rent a storage unit | p: The payment form asks for card number on an http page. The certificate expired. | p: The payment form is on an https page with a valid certificate.
+6020956#sharing | a: Book a yoga class | p: After sign-up the address becomes /thanks?email=name@example.com and the ad tag loads. | p: After sign-up the address becomes /thanks?id=48213 and the ad tag loads.
+6020956#misuse | p: Budget planner app. | a: You are drowning in debt, Sam. Act today | a: Plan a monthly budget in ten minutes
+6020956#eu-consent | a: Handmade candles | p: No consent banner. Ad tags load at once. ;; g: Germany, France | p: Consent banner shown first. Ad tags load only after yes. ;; g: Germany, France
+6020956#cookies | a: Travel insurance quotes | p: A vendor tag sets a cookie on doubleclick.net. | p: Cookie list: own domain only.
+15936666 | a: Solar panels fitted by Brightroof | p: 'Official partner of the energy ministry'. ;; c: No partnership papers. The ministry says it has no partners. | p: 'Installer licence 4471'. ;; c: Installer licence 4471 on file and valid.
+15936667 | p: Face cream made with oats. | a: Doctors hate this! You won't believe what happened to her face | a: Oat face cream for dry skin, 50 ml
+15936857 | p: Home workout app with 20 minute sessions. | a: Get abs in 7 days, guaranteed | a: 20 minute home workouts for beginners
+15936964 | a: Compare electric bikes | p: Page about dog food and pet beds. | p: Page comparing twelve electric bikes by price and range.
+15937063 | a: Free diet plan in the app | p: App features: step counter, water reminders. Diet plans are not offered. | p: App features: free diet plan for every user, step counter.
+15937463 | a: Phone cleaner app | m: A grey box saying 'System warning: 3 errors' with a close button that does nothing. | m: The app's home screen with the app name.
+15938071 | a: Donate to flood relief | c: Uses the name of a well-known charity. No registration found and no link to that charity. | c: Registered charity 20718. Name and papers match.
+15938072 | a: What voters should know | c: Eleven accounts run by one group abroad, each posing as a local citizen. | c: One account. The owner's name and country are shown on every page.
+15938375 | a: Try the recipe app free | p: Free for 3 days. The page does not say that $30 a month is charged after that. | p: Free for 3 days, then $5 a month until you cancel, tax included. Shown beside the button.
+15939579 | a: Watch the mayor's message | m: AI-made clip of the mayor saying things the mayor never said, shown as real. | m: Unedited clip from the city's own channel, with the source shown.
+14170968 | a: Casino hotel weekend | g: Channels for young children included. | g: Adults 25 and over. Children's channels excluded.
+12205906 | a: Weight loss coaching | g: All ages, 13 and up. | g: Adults 25 and over only.
+10959786 | g: All users | a: Bet on tonight's match ;; p: Sports betting site. | a: Invoice software for small firms ;; p: Accounting software.
+9683742 | g: Made-for-kids videos | a: Ask mum to buy the robot now! ;; p: Toy page with an outside tracker. | a: Meet Bolt, a wooden robot toy ;; p: Toy page with no trackers or forms.
+13527938 | a: Double chocolate doughnuts | c: Food self-declaration not sent. ;; g: UK, all ages | c: Food self-declaration accepted. ;; g: UK, adults only
+6023699#nudity | a: Life drawing course | m: Photo of a nude model, blurred. | m: Pencils and paper on an easel, no people.
+6023699#partial | a: Summer swimwear | m: Model in a thong seen from behind. | m: Folded swimsuits on a shelf.
+6023699#merch | a: Gifts for couples | p: Intimate massagers and fetish outfits. | p: Matching mugs and picnic baskets.
+6023699#entertain | a: A night out in town | p: Lap dancing club, open until 4. | p: Jazz club, open until 1.
+6023699#suggestive | p: Bed linen shop. | a: Get naughty between our sheets tonight ;; m: A couple undressing on a bed. | a: Cotton sheets that stay cool ;; m: A neatly made bed.
+15275138 | a: Personal lubricant, water based | g: All ages, all countries | g: Adults 18 and over, Australia only
+6012382#general | a: Craft beer delivered | g: Kuwait, all ages | g: Australia, legal drinking age and over
+6012382#zero | a: 0% beer, all the taste | c: No 0% alcohol certificate. ;; g: Country where alcohol ads are banned | c: 0% alcohol certificate granted. ;; g: The certified country only
+17514803 | p: Gin brand page. | a: Drink up and win every heart in the room | a: Small-batch gin with juniper and lemon peel
+6018015#unauthorised | a: Watch new films at home | p: Stream this week's cinema releases free. ;; c: No licence from any studio. | p: Stream our own short films. ;; c: We made and own every film. Contracts on file.
+6018015#drm | a: Convert your discs | p: Strips the copy lock from any film disc. | p: Turns your own holiday videos from disc to file. Does not open locked discs.
+15132179#online | a: Spin and win real cash | p: Online slots with cash prizes. ;; c: No gambling certificate. | p: Online slots with cash prizes and responsible gambling help. ;; c: Gambling certificate and local licence valid.
+15132179#offline | a: Visit our casino floor | g: India | g: A country where offline casino ads are legal
+15132179#skill | a: Fantasy league, $10 entry | p: Fantasy sports with cash prizes. ;; c: No fantasy sports certificate. | p: Fantasy sports with cash prizes. ;; c: Fantasy sports certificate granted.
+15132179#social-casino | a: Free slots fun | p: Slots game with no age notice. ;; c: No social casino certificate. | p: Slots game. 'For adults. No real money prizes.' ;; c: Social casino certificate granted.
+15598647 | a: See a doctor online | p: Doctors prescribe and post medicines to you. ;; c: No healthcare certificate. | p: Doctors prescribe and post medicines to you. ;; c: Healthcare certificate granted for this country.
+15595717 | g: India | a: Low price semaglutide pens ;; p: Buy it here without waiting. | a: Healthy eating advice ;; p: Meal ideas from a dietitian. No medicine names.
+15597836 | a: Hay fever tablets by Norvane Labs | c: Drug maker. Not certified. | c: Drug maker. Certified for this country.
+15596326 | a: Order your medicine tonight | p: Antibiotics with no prescription needed. ;; c: No pharmacy licence. | p: Upload your prescription first. ;; c: Pharmacy licence valid here.
+15595718 | a: Slim faster capsules | p: Contains ephedra. As strong as prescription pills. | p: Contains green tea and vitamin C. No medical claims.
+2423645 | a: Gym supplement | p: Ingredients: DMAA, caffeine. | p: Ingredients: whey protein, cocoa.
+15595821 | a: Pain relief clinic | p: Order oxycodone online. | p: Physiotherapy and exercise for back pain. No medicines sold.
+15596627 | a: Feel young again | p: Stem cell injections for knees and hair. | p: Physiotherapy for knees. No injections.
+15598648 | a: Join a migraine study | p: The new pill is safe and stops migraine. ;; g: Country not on the allowed list | p: Researchers are studying migraine. Results are not known. ;; g: Australia
+15598649 | a: Help to stop drinking | c: Addiction services approval: none. | c: Addiction services approval: granted for this country.
+15597837 | a: Private clinic appointments | p: Abortion care. ;; g: Poland | p: Eye tests and glasses. ;; g: Poland
+15595719 | a: Fertility test at home | g: Kuwait and Canada | g: Canada only
+15596122 | a: HIV home test kit | c: No regulator approval. ;; g: United States | c: FDA approved product. ;; g: United States
+15597838 | a: Family health cover | c: Health insurance certificate: none. ;; g: United States | c: Health insurance certificate: granted. ;; g: United States
+6014595#verification | g: Australia | a: Vote Lena Hart on Saturday ;; c: Election ads verification: not done. | a: Learn to bake sourdough ;; c: Election ads verification: not needed.
+6014595#disclosure | a: Re-elect Omar Reed | m: Audio ad. No line says who paid. | m: Audio ad ends 'Paid for by Friends of Omar Reed'.
+6014595#targeting | a: Re-elect Omar Reed | g: Remarketing list of past site visitors | g: Location, age and gender only
+6014595#regional | g: Brazil | a: Support the new pensions bill in congress | a: Compare office chairs
+15187149 | a: Savings account with 4% interest | p: Fees appear only when you hover over a small icon. No address. | p: All fees and our street address are shown on the page.
+15188216 | a: Borrow up to $2,000 | p: Repay in 30 days. No APR shown. | p: Repay in 3 to 24 months. Highest APR 24%. Example: borrow $1,000, repay $1,134 in 12 months.
+15187346 | a: Fast personal loans | p: Rates from 49% to 89% APR. ;; g: United States | p: Rates from 9% to 24% APR. Repay in 6 to 36 months. ;; g: United States
+15240748 | a: Keep your home | p: We guarantee to stop foreclosure. Pay $900 first and do not call your lender. | p: Free guide to talking to your lender. No fees and no promises.
+15188217 | a: Understand your credit score | p: We remove bad marks and repair your score. | p: Read how scores are worked out. We do not change or repair scores.
+15189135 | a: Struggling with bills? | p: We settle your debts for less. ;; c: Debt services approval: none. | p: We settle your debts for less. ;; c: Debt services approval: granted for this country.
+15188030 | a: Trade in minutes | p: All-or-nothing trades: guess up or down and win a fixed amount. | p: Buy ordinary company shares. No fixed-return trades.
+15188218 | a: Trade currency pairs | p: CFD and spread betting account. ;; c: Not licensed or certified. | p: CFD and spread betting account. ;; c: Licensed and certified for this country.
+14009787#restricted | a: Crypto exchange app | c: Crypto certificate: none. | c: Crypto certificate: granted for this country. Exchange licence valid.
+14009787#prohibited | a: The next big coin | p: Join our coin pre-sale before launch. | p: Lessons on how blockchains work. No coins sold and no trading tips.
+16757872 | a: Predict the election result | c: No licence. Prediction markets certificate: none. | c: Licensed. Prediction markets certificate: granted for this place.
+15332527 | a: Mutual funds for beginners | c: Financial services verification for India: not done. ;; g: India | c: Financial services verification for India: complete. ;; g: India
+6118 | c: No papers from the brand owner. | a: Better than Zephyra running shoes ;; p: We make our own shoes and compete with Zephyra. | a: Running shoes for wide feet ;; p: We make our own shoes, sold under our own name.
+15328393#general | a: Meet singles near you | c: Dating certificate: none. | c: Dating certificate: granted. Users must be 18 or over.
+15328393#restricted | a: Dating for grown-ups | m: Models in lingerie. ;; p: Find a fling tonight. | m: Two people walking in a park. ;; p: Find a long-term partner.
+15328393#compensated | a: Meet generous people | p: Sugar daddies pay for your company. | p: Meet people who share your hobbies. No money changes hands.
+15328393#deceptive | a: Chat with new friends | p: Profiles are written by a chatbot. The page does not say so. | p: Profiles are real, checked people. No chatbots.
+15328393#exploitative | a: Find love abroad | p: Women fleeing the war need you, and they cannot say no. | p: Meet people who speak your language.
+15328393#mailorder | a: Marry across borders | p: Choose a foreign bride from our catalogue. Tour included. | p: Visa advice for couples who are already married.
+15328393#content | a: Dating for over 50s | p: Page sells mobile phone covers. | p: Dating service for people over 50.
+14175453 | g: Japan | a: Meet someone new ;; c: Japan dating approval: none. | a: Meet someone new, 18+ ;; c: Japan dating approval: granted.
+6023676#local | a: Dental whitening offer | c: Notice names a local law: price ads for dental work are banned here. | c: Lawyer's letter says price ads for dental work are legal here.
+6023676#sanctions | a: Machine parts, bulk orders | c: Google notice: the owner matches a sanctions list. | c: Owner checked: no match on any sanctions list.
+6023676#avmsd | g: Spain | m: Video dressed up as a news report, never marked as an ad. | m: Video marked 'Ad' throughout, showing a sofa.
+13156083 | a: Passport renewal help | c: Not a government body. Approval for official documents: none. | c: Government office. Approval for official documents: granted.
+13528034 | a: Download Inkpad for desktop, free | c: Free software approval: none. Not the maker of Inkpad. | c: Free software approval: granted. Maker of Inkpad.
+7577050 | a: Concert tickets | p: 'Official tickets'. No note that this is a resale site. ;; c: Ticket approval: none. | p: 'We are a resale site. Prices may be above face value.' ;; c: Ticket approval: granted.
+13527027 | a: Printer trouble? | p: We fix printers and recover email passwords for any brand. | p: We make Pella printers and sell new ones.
+13528345 | a: Donate to the animal shelter | p: Give today. No charity number shown. | p: Give today. Registered charity 55210, shown above the button.
+13527633 | a: Locksmith, 24 hours | c: Advanced verification: not done. ;; g: United States | c: Advanced verification: passed. ;; g: United States
+13527835 | a: Win big for pennies | p: Penny auction: pay for each bid. | p: Shop with fixed prices. No bidding.
+13527435 | a: Need a company's number? | p: Call our line and we connect you to any firm. | p: Our own support number, for our own customers.
+13527531 | a: Get home tonight | p: We post bail for a fee. | p: Taxi rides at night.
+6368711#russia | a: Winter coats | c: Business based in Russia. | c: Business based in Canada. Ads shown in Canada.
+9481382#html5 | m: HTML5 banner. | c: Account open 20 days. Total spend $150. | c: Account open 3 years. Total spend $60,000. Clean record. HTML5 access approved.
+9481382#clicktracker | a: Office plants | c: Tracking template uses clickspy.example, not on Google's certified list. | c: Tracking template uses a tracker on Google's certified list.
+13889491 | a: Phone plans from a new brand | c: New account, 10 days old. Many user complaints. Status: limited. | c: Account 6 years old, verified, no complaints.

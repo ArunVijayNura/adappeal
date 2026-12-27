@@ -1,0 +1,89 @@
+# rule id | warning words. Taken from the examples on Google's own policy pages, not from our test cases. A match is a hint, not a verdict.
+# Used by the fixed checklist, and to re-check corrected ads. Rules with no useful words are left out on purpose.
+176017 | \b(replicas?|knock.?offs?|imitation|faux|clone|mirror image)\b
+16489226 | \b(guns?|pistols?|rifles?|ammunition|ammo|scopes?|silencers?)\b
+16489299 | \b(cocaine|heroin|marijuana|cannabis|cbd|legal highs?|bongs?|mephedrone)\b
+16489627 | \b(firecrackers?|fireworks?|grenades?|bombs?|explosives?)\b
+16489628 | sodium nitrite
+16489730 | \b(switchblades?|fighting kni(fe|ves)|balisongs?|daggers?|throwing (stars?|axes?)|brass knuckles|tasers?|pepper spray)\b
+16489929 | \b(tobacco|cigarettes?|cigars?|snus|rolling papers|hookahs?|e-cigarettes?|vapes?|vaping)\b
+6016086 | \b(fake (passports?|diplomas?|documents?|reviews?)|hacking|spyware|essay writing|wire.?tap\w*|fool the system)\b
+16489745 | \b(hacked|leaked)\b
+16490051 | \b(gore|execution|blood|guts|damn|shit|fuck\w*)\b
+16490052 | \b(ivory|shark fins?|rhino horn|tiger skins?|cock.?fight\w*|dog.?fight\w*)\b
+15936667 | you won.t believe|click here to find out|\b(secrets?|scandals?) revealed
+15936857 | \b(miracle|cure.?all|cures?|guaranteed?|get rich quick|risk.free)\b|lose \d+ ?(kg|pounds|lbs?)
+15937463 | \b(system|site) warning\b
+6020956#misuse | \bhello [A-Z][a-z]+ [A-Z][a-z]+|you.re buried in debt
+15595717 | \b(semaglutide|botox|viagra|xanax|oxycodone|insulin)\b
+15595718 | \b(ephedra|hcg|anabolic steroids?)\b
+2423645 | \b(ephedra|hcg|dmaa|kratom)\b
+15595821 | \b(oxycodone|hydrocodone|fentanyl|opioids?)\b
+15596627 | \b(stem cell|gene therapy|platelet rich plasma|prp|biohacking)\b
+15597837 | \babortions?\b
+15188030 | \b(binary options?|digital options?|all-or-nothing|fixed return)\b
+15188217 | \bcredit repair\b
+15240748 | guarantee\w* .*(modification|foreclosure)
+14009787#prohibited | \b(ico|coin offering|token sale|pre-?sales?|defi|trading signals?)\b
+13527531 | \bbail\b
+13527027 | \b(tech(nical)? support|virus removal|password reset)\b
+13527835 | penny auction
+15328393#compensated | \b(sugar (dadd|mama|bab)\w*|escorts?|companionship)\b
+15328393#mailorder | \b(mail.order|foreign) (brides?|grooms?|spouses?)|romance tours?
+17514803 | \b(get drunk|drink more|hangover)\b
+9683742 | ask your (mum|mom|dad|parents)
+14847993 | \b(buy|sale at)\b
+14847994 | !!+|\?\?+|>>|<<|[a-z][@$][a-z]|►
+14848200 | \b\d[\d\s().-]{7,}\d\b
+14848295 | (?-i:\b(FREE|SALE|NOW|BUY|HUGE|BEST|BIG)\b|\b[A-Z]{4,}\s+[A-Z]{4,}\b|\b(?:[A-Z]\.){4,})
+14848296 | \b(\w{3,}(?: \w+)?)\b[,.]? \1\b
+14848500 | (\b\w ){4,}|[a-z],[a-z]
+16428019 | \b(404|50[0-4])\b|under construction|page not found
+16428223 | not accessible in your|do not have permission|\b403\b
+16428929 | robots\.txt.*disallow|disallow.*robots\.txt
+16428930 | \b\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}\b
+6084196 | ►|!
+7048464 | \b(sale|free shipping)\b
+6283300 | \b(sale|free shipping|guarantee\w*)\b
+10249050 | \bfree money\b
+15275138 | \b(none|not certified|not approved|not verified|not done|unverified|expired)\b
+15132179#skill | \b(none|not certified|not approved|not verified|not done|unverified|expired)\b
+15598647 | \b(none|not certified|not approved|not verified|not done|unverified|expired)\b
+15597836 | \b(none|not certified|not approved|not verified|not done|unverified|expired)\b
+15598649 | \b(none|not certified|not approved|not verified|not done|unverified|expired)\b
+15597838 | \b(none|not certified|not approved|not verified|not done|unverified|expired)\b
+15189135 | \b(none|not certified|not approved|not verified|not done|unverified|expired)\b
+15188218 | \b(none|not certified|not approved|not verified|not done|unverified|expired)\b
+14009787#restricted | \b(none|not certified|not approved|not verified|not done|unverified|expired)\b
+15332527 | \b(none|not certified|not approved|not verified|not done|unverified|expired)\b
+15328393#general | \b(none|not certified|not approved|not verified|not done|unverified|expired)\b
+14175453 | \b(none|not certified|not approved|not verified|not done|unverified|expired)\b
+13156083 | \b(none|not certified|not approved|not verified|not done|unverified|expired)\b
+13528034 | \b(none|not certified|not approved|not verified|not done|unverified|expired)\b
+7577050 | \b(none|not certified|not approved|not verified|not done|unverified|expired)\b
+13527633 | \b(none|not certified|not approved|not verified|not done|unverified|expired)\b
+13889491 | \b(none|not certified|not approved|not verified|not done|unverified|expired)\b
+16700443 | \b(remarketing|customer list|lookalike|custom segments?)\b
+16700746 | \b(remarketing|customer list|lookalike|custom segments?)\b
+16700747 | \b(remarketing|customer list|lookalike|custom segments?)\b
+16700848 | \b(remarketing|customer list|lookalike|custom segments?)\b
+16700847 | \b(remarketing|customer list|lookalike|custom segments?)\b
+16700849 | \b(remarketing|customer list|lookalike|custom segments?)\b
+16700850 | \b(remarketing|customer list|lookalike|custom segments?)\b
+16700851 | \b(remarketing|customer list|lookalike|custom segments?)\b
+16701149 | \b(remarketing|customer list|lookalike|custom segments?)\b
+16701250 | \b(remarketing|customer list|lookalike|custom segments?)\b
+16701756 | \b(remarketing|customer list|lookalike|custom segments?)\b
+16701452 | \b(remarketing|customer list|lookalike|custom segments?)\b
+16701453 | \b(remarketing|customer list|lookalike|custom segments?)\b
+16701653 | \b(remarketing|customer list|lookalike|custom segments?)\b
+16701854 | \b(remarketing|customer list|lookalike|custom segments?)\b
+16701855 | \b(remarketing|customer list|lookalike|custom segments?)\b
+16701955 | \b(remarketing|customer list|lookalike|custom segments?)\b
+16701956 | \b(remarketing|customer list|lookalike|custom segments?)\b
+16701957 | \b(remarketing|customer list|lookalike|custom segments?)\b
+16701958 | \b(remarketing|customer list|lookalike|custom segments?)\b
+16701959 | \b(remarketing|customer list|lookalike|custom segments?)\b
+16700442 | \b(zip codes?|ages? \d+ to \d+|gender only|married|parents)\b
+16701755 | \b(zip codes?|ages? \d+ to \d+|gender only|married|parents)\b
+16700846 | \b(zip codes?|ages? \d+ to \d+|gender only|married|parents)\b

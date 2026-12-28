@@ -58,7 +58,7 @@ def run(case):
     except DailyLimit:
         stopped.append("daily limit")
         return
-    except RuntimeError as e:
+    except (RuntimeError, OSError) as e:  # a lost connection skips the case; the next run picks it up
         print(case.id, e)
         return
     row = {"case": case.id, "model": getattr(model, "model", "none"), "decision": asdict(d), "trace": trace}

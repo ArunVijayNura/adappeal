@@ -90,7 +90,7 @@ class Gemini:
                     raise RuntimeError(f"Gemini error {e.code}: {text[:400]}") from None
                 wait = re.search(r"retry in ([\d.]+)s", text)
                 time.sleep(min(float(wait[1]) + 1 if wait else 2**attempt * 2, 65))
-            except (urllib.error.URLError, TimeoutError) as e:
+            except OSError as e:  # lost connection or timeout
                 if attempt == 5 or isinstance(getattr(e, "reason", None), ssl.SSLError):
                     raise
                 time.sleep(2**attempt)

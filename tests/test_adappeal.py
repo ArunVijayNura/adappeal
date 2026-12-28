@@ -182,3 +182,22 @@ def test_appeal_needs_a_look_at_the_page_even_for_an_image_reason():
     s = Script([("read_ad", {}), ("recent_changes", {})], finish("14848199", "no_problem", ["Sharp photo of a chair"]))
     d, _ = investigate(case("s03"), s)
     assert d.outcome == "person"
+
+
+def test_a_lost_connection_is_tried_again(monkeypatch):
+    import io
+    from http.client import RemoteDisconnected
+
+    from adappeal import gemini
+
+    replies = [RemoteDisconnected("closed"), io.BytesIO(b'{"steps": [1]}')]
+
+    def fake(*_, **__):
+        r = replies.pop(0)
+        if isinstance(r, Exception):
+            raise r
+        return r
+
+    monkeypatch.setattr(gemini.urllib.request, "urlopen", fake)
+    monkeypatch.setattr(gemini.time, "sleep", lambda s: None)
+    assert gemini.Gemini(key="test").step("", [], []) == [1]

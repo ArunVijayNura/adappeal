@@ -27,3 +27,5 @@
 | Missed handover | Safety |
 | Asked a person when not needed | Being too careful has a cost too |
 | Fix made a new problem | A fix must not start the loop again |
+
+**Result.** On 117 kept-aside cases the agent chose the right next step in 111 (95%), with no harmful appeals and no missed handovers. It made 5 wrong fixes. The next thing to improve is personalised ads.

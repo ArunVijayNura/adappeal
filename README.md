@@ -1,6 +1,10 @@
-# AdAppeal
+# 🔎 AdAppeal
 
 **Google rejected your ad. Should you fix it, appeal it, or ask a person?** AdAppeal is an AI agent that investigates the rejection, shows its evidence, and proposes one next step. A person approves everything.
+
+**[▶ Try it live](https://adappeal.streamlit.app/)** · [![CI](https://github.com/ArunVijayNura/adappeal/actions/workflows/ci.yml/badge.svg)](https://github.com/ArunVijayNura/adappeal/actions/workflows/ci.yml)
+
+![A rejected ad, the agent's answer and its evidence](docs/img/case.png)
 
 > Every ad, page and account here is made up. Not affiliated with Google. It does not cover every case and cannot promise approval.
 
@@ -8,13 +12,16 @@
 
 **On 117 cases the AI agent had never seen, it chose the right next step in 111 (95%). A fixed checklist got 80 (68%).**
 
-| Same 117 unseen cases | AI agent | Checklist |
-|---|--:|--:|
-| Right next step | **111** | 80 |
-| Appealed when the rejection was right (worst mistake) | **0** | 3 |
-| Suggested a wrong fix | 5 | **3** |
-| Missed a case that needed a person | 0 | 0 |
-| Asked a person when not needed | **1** | 34 |
+| Unseen cases | AI agent | Checklist | One AI answer, no checks |
+|---|--:|--:|--:|
+| Cases run | 117 | 117 | 114 (3 still to run) |
+| Right next step | **111 (95%)** | 80 (68%) | 66 (58%) |
+| Appealed when the rejection was right (worst mistake) | **0** | 3 | 1 |
+| Suggested a wrong fix | 5 | **3** | 36 |
+| Missed a case that needed a person | **0** | **0** | 30 |
+| Asked a person when not needed | **1** | 34 | **1** |
+
+The last column is the same AI model, given all the case details at once. It has no checks to choose and no safety rules in code.
 
 These cases cover one rule in five. They were kept aside while the agent was built, and it was not changed after this test began. All cases are made up and follow the same policy table the agent uses, so real rejections could be harder.
 

@@ -142,10 +142,14 @@ with tab_table:
     )
 
 with tab_score:
-    st.write("Every case is made up and has a known right answer. Each method is scored on the cases it has been run on.")
+    kept = [c for c in cases.values() if c.held_out]
+    st.markdown(
+        f"**Fair test: {len(kept)} cases kept aside while the agent was built.** Every case is made up and has a known right answer. "
+        "The agent was not changed after this test began."
+    )
     rows = []
     for name, res in saved.items():
-        s = summary({k: v["decision"] for k, v in res.items()}, list(cases.values()))
+        s = summary({k: v["decision"] for k, v in res.items()}, kept)
         rows.append(
             {
                 "Method": NAMES[name],
@@ -160,10 +164,11 @@ with tab_score:
             }
         )
     st.dataframe(pd.DataFrame(rows), hide_index=True)
-    always = sum(c.outcome == "person" for c in cases.values()) / len(cases)
+    always = sum(c.outcome == "person" for c in kept) / len(kept)
     st.caption(f"For comparison: sending every case to a person would get {always:.0%} of next steps right, and help nobody.")
     pick = st.selectbox("Score for every rule", list(saved), format_func=NAMES.get)
     per = pd.DataFrame(by_rule({k: v["decision"] for k, v in saved[pick].items()})).sort_values(["right_outcome", "rule"])
+    per["missed"] = per["missed"].map(lambda m: "; ".join(KIND.get(k, k) for k in m.split(", ") if k))
     per["kept_aside"] = per["kept_aside"].map({True: "Yes", False: "No"})
     st.dataframe(
         per.rename(

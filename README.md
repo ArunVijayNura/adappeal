@@ -4,28 +4,26 @@
 
 > Every ad, page and account here is made up. Not affiliated with Google. It does not cover every case and cannot promise approval.
 
-## What I found so far
+## What I found
 
-**The AI agent chose the right next step in 48 of 54 cases (89%). A fixed checklist got 30 of the same 54 (56%).**
+**On 117 cases the AI agent had never seen, it chose the right next step in 111 (95%). A fixed checklist got 80 (68%).**
 
-| Same 54 cases | AI agent | Checklist |
+| Same 117 unseen cases | AI agent | Checklist |
 |---|--:|--:|
-| Right next step | **48** | 30 |
-| Tricky cases (24) | **19** | 10 |
-| Normal cases (30) | **29** | 20 |
-| Appealed when the rejection was right (worst mistake) | 2 | 4 |
-| Suggested a wrong fix | 2 | **0** |
-| Missed a case that needed a person | **0** | 1 |
-| Asked a person when not needed | **3** | 19 |
+| Right next step | **111** | 80 |
+| Appealed when the rejection was right (worst mistake) | **0** | 3 |
+| Suggested a wrong fix | 5 | **3** |
+| Missed a case that needed a person | 0 | 0 |
+| Asked a person when not needed | **1** | 34 |
 
-**This is an early trial score, not the final one.** I used the mistakes in these cases to improve the agent, so the score is not a fair test. The agent has changed since then and the new version has not been scored yet. One rule in five (117 cases) is kept aside for the fair test, and the AI has not run on any of them yet.
-
-The checklist has run on all 606 cases and got 424 right (70%).
+These cases cover one rule in five. They were kept aside while the agent was built, and it was not changed after this test began. All cases are made up and follow the same policy table the agent uses, so real rejections could be harder.
 
 ### Where the agent lost
-- **It appealed while something else was broken.** The reason Google gave looked wrong, but the ad or page had a second problem. The agent now checks for that before any appeal.
-- **It suggested two wrong fixes.** One told a real reseller to remove a brand name before reading their page.
-- **The checklist is safer on fixes.** It made no wrong fix here, mostly because it asks a person far more often.
+- **All 6 misses were ads Google had rejected by mistake.** The agent should have appealed. It suggested changing the ad in 5 and asked a person in 1. It got 25 of 31 such cases right.
+- **Personalised ads is its weakest area, with 4 of the 6 misses.** These rules depend on who the ad targets. The agent sometimes judged the wording alone.
+- **The checklist made fewer wrong fixes,** mostly because it asks a person far more often.
+
+An earlier trial on 54 other cases scored 48 (89%). Its mistakes were used to improve the agent, so it is not a fair score.
 
 ## How it works
 1. You give it the rejection reason, the ad, the landing page and basic account facts.
@@ -46,7 +44,7 @@ python scripts/run_eval.py checklist
 python scripts/run_eval.py agent --only kept_aside   # needs your own GEMINI_API_KEY in .env
 ```
 
-The trial answers behind the table are in [data/trials](data/trials/trial_2.jsonl). Model: `gemini-3.5-flash-lite`, on the free tier (500 requests a day).
+The answers behind the table are in [data/runs](data/runs/agent.jsonl), and the earlier trial is in [data/trials](data/trials/trial_2.jsonl). Model: `gemini-3.5-flash-lite`, on the free tier (500 requests a day).
 
 ## More
 [Product requirements](docs/PRD.md) · [Decisions and limits](docs/DECISIONS.md) · To check claims before an ad runs, see [ClaimProof](https://github.com/ArunVijayNura/claimproof).

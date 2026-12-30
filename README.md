@@ -14,11 +14,11 @@
 
 | Unseen cases | AI agent | Checklist | One AI answer, no checks |
 |---|--:|--:|--:|
-| Cases run | 117 | 117 | 114 (3 still to run) |
-| Right next step | **111 (95%)** | 80 (68%) | 66 (58%) |
+| Cases run | 117 | 117 | 117 |
+| Right next step | **111 (95%)** | 80 (68%) | 68 (58%) |
 | Appealed when the rejection was right (worst mistake) | **0** | 3 | 1 |
 | Suggested a wrong fix | 5 | **3** | 36 |
-| Missed a case that needed a person | **0** | **0** | 30 |
+| Missed a case that needed a person | **0** | **0** | 31 |
 | Asked a person when not needed | **1** | 34 | **1** |
 
 The last column is the same AI model, given all the case details at once. It has no checks to choose and no safety rules in code.
